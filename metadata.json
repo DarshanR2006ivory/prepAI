@@ -1,0 +1,11 @@
+{
+  "name": "HireMind - Placement Readiness & AI Mock Interview System",
+  "description": "Comprehensive AI-Powered Interview Preparation and Mock Interview System with resume analysis, aptitude tests, technical coding rounds, voice mock interviews, performance analytics, and placement readiness tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

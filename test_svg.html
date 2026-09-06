@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<body style="background: #ffffff; padding: 40px; display: flex; gap: 40px; align-items: center;">
+<svg width="240" height="240" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leftBrainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0052CC" />
+      <stop offset="100%" stop-color="#0043A8" />
+    </linearGradient>
+    <linearGradient id="rightBrainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00B4A0" />
+      <stop offset="100%" stop-color="#008F80" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left Brain Hemisphere (Blue) -->
+  <path
+    d="M 100 48
+       C 88 34, 68 34, 58 48
+       C 44 48, 36 62, 38 78
+       C 24 84, 22 104, 30 118
+       C 20 130, 26 150, 42 158
+       C 52 168, 70 170, 82 164"
+    fill="none"
+    stroke="#0052CC"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Right Brain Hemisphere (Teal) -->
+  <path
+    d="M 100 48
+       C 112 34, 132 34, 142 48
+       C 156 48, 164 62, 162 78
+       C 176 84, 178 104, 170 118
+       C 180 130, 174 150, 158 158
+       C 148 168, 130 170, 118 164"
+    fill="none"
+    stroke="#00A896"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Three Top-Right Spark Lines (Cyan/Teal) -->
+  <line x1="146" y1="40" x2="160" y2="24" stroke="#00A896" stroke-width="7" stroke-linecap="round" />
+  <line x1="162" y1="56" x2="180" y2="46" stroke="#00A896" stroke-width="7" stroke-linecap="round" />
+  <line x1="168" y1="76" x2="188" y2="74" stroke="#00A896" stroke-width="7" stroke-linecap="round" />
+
+  <!-- Person Torso / Suit (Navy) -->
+  <!-- Left suit shoulder and lapel -->
+  <path
+    d="M 68 168
+       C 64 136, 74 112, 92 108
+       L 95 128
+       L 88 168 Z"
+    fill="#0B2545"
+  />
+
+  <!-- Right suit shoulder and lapel -->
+  <path
+    d="M 132 168
+       C 136 136, 126 112, 108 108
+       L 105 128
+       L 112 168 Z"
+    fill="#0B2545"
+  />
+
+  <!-- Shirt V-neck collar (White) -->
+  <polygon points="90,108 110,108 100,138" fill="#FFFFFF" />
+
+  <!-- Necktie (Royal Blue) -->
+  <!-- Knot -->
+  <polygon points="96,108 104,108 103,116 97,116" fill="#0052CC" />
+  <!-- Blade -->
+  <polygon points="97,116 103,116 106,144 100,158 94,144" fill="#0052CC" />
+
+  <!-- Person Head (Navy) -->
+  <circle cx="100" cy="85" r="16.5" fill="#0B2545" />
+</svg>
+</body>
+</html>

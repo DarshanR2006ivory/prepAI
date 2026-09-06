@@ -1,0 +1,192 @@
+<svg viewBox="0 0 600 600" width="600" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Left Column Gradient (Vibrant Blue to Deep Navy) -->
+    <linearGradient id="hm-blue-stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0066FF" />
+      <stop offset="40%" stop-color="#004AD7" />
+      <stop offset="100%" stop-color="#022761" />
+    </linearGradient>
+
+    <!-- Crossbar 3D Shadow Ribbon -->
+    <linearGradient id="hm-blue-fold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#021C4A" />
+      <stop offset="50%" stop-color="#00359E" />
+      <stop offset="100%" stop-color="#005BEE" />
+    </linearGradient>
+
+    <!-- Center Person Head Gradient -->
+    <linearGradient id="hm-person-head" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0052CC" />
+      <stop offset="100%" stop-color="#00308F" />
+    </linearGradient>
+
+    <!-- Right Column & Head Gradient (Bright Turquoise to Deep Cyan Teal) -->
+    <linearGradient id="hm-teal-stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D2B4" />
+      <stop offset="35%" stop-color="#00B89C" />
+      <stop offset="100%" stop-color="#007566" />
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== EMBLEM (Stylized 'H') ==================== -->
+  <g transform="translate(0, -5)">
+    <!-- LEFT PILLAR OF 'H' -->
+    <path
+      d="M 158 98
+         L 218 98
+         C 236 98, 246 112, 246 130
+         L 246 345
+         L 158 345
+         Z"
+      fill="url(#hm-blue-stem)"
+    />
+
+    <!-- CROSSBAR FOLD / RIBBON WITH 3D DEPTH -->
+    <!-- Lower shadow curve -->
+    <path
+      d="M 158 260
+         C 158 310, 205 345, 246 345
+         L 246 252
+         C 200 248, 172 230, 158 210
+         Z"
+      fill="url(#hm-blue-fold)"
+    />
+
+    <!-- Crossbar swooping arm connecting left pillar to right head profile -->
+    <path
+      d="M 174 218
+         C 205 242, 252 278, 348 258
+         L 348 218
+         C 285 240, 245 220, 218 190
+         C 198 200, 184 208, 174 218
+         Z"
+      fill="#005BEA"
+    />
+
+    <!-- Secondary bridge arm curve supporting the head -->
+    <path
+      d="M 230 236
+         C 260 274, 305 272, 348 254
+         L 348 218
+         C 305 238, 268 230, 242 205
+         C 236 218, 232 228, 230 236
+         Z"
+      fill="url(#hm-blue-fold)"
+    />
+
+    <!-- CENTER PERSON HEAD -->
+    <circle cx="294" cy="198" r="29" fill="url(#hm-person-head)" />
+
+    <!-- RIGHT PILLAR OF 'H' (HEAD PROFILE & TRUNK) -->
+    <path
+      d="M 348 254
+         L 348 345
+         L 424 345
+         C 424 345, 424 238, 424 225
+         C 434 225, 452 216, 458 204
+         C 454 196, 448 194, 448 188
+         C 448 184, 454 182, 456 178
+         C 448 174, 442 170, 442 165
+         C 450 162, 465 158, 464 150
+         C 458 142, 448 138, 446 130
+         C 444 116, 436 98, 412 90
+         C 388 82, 356 94, 342 118
+         C 328 142, 334 176, 348 218
+         Z"
+      fill="url(#hm-teal-stem)"
+    />
+
+    <!-- WHITE NEURAL CIRCUIT TREE INSIDE TEAL HEAD PROFILE -->
+    <g stroke="#FFFFFF" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Main trunk line -->
+      <path
+        d="M 374 235
+           C 376 205, 386 182, 394 165"
+        stroke-width="5.5"
+      />
+
+      <!-- Branch 1 (left node) -->
+      <path
+        d="M 382 195
+           C 372 185, 362 172, 362 155"
+        stroke-width="4.5"
+      />
+
+      <!-- Branch 2 (top-left node) -->
+      <path
+        d="M 390 175
+           C 386 155, 382 142, 386 128"
+        stroke-width="4.5"
+      />
+
+      <!-- Branch 3 (top-right node) -->
+      <path
+        d="M 394 165
+           C 404 150, 416 142, 424 135"
+        stroke-width="4.5"
+      />
+
+      <!-- Branch 4 (forehead node) -->
+      <path
+        d="M 394 178
+           C 410 178, 424 176, 430 172"
+        stroke-width="4.5"
+      />
+    </g>
+
+    <!-- 4 White Circuit Nodes -->
+    <circle cx="362" cy="153" r="8" fill="#FFFFFF" />
+    <circle cx="386" cy="126" r="8" fill="#FFFFFF" />
+    <circle cx="425" cy="133" r="8" fill="#FFFFFF" />
+    <circle cx="432" cy="171" r="8" fill="#FFFFFF" />
+  </g>
+
+  <!-- ==================== TYPOGRAPHY ==================== -->
+  <!-- "HireMind" Brand Name -->
+  <g transform="translate(300, 442)" text-anchor="middle">
+    <text
+      font-family="'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif"
+      font-weight="800"
+      font-size="68"
+      letter-spacing="-1.5"
+    >
+      <tspan fill="#002D6E">Hire</tspan><tspan fill="#00A896">Mind</tspan>
+    </text>
+  </g>
+
+  <!-- Subheading 1: "SMART HIRING BRIGHTER FUTURES" -->
+  <g transform="translate(300, 482)" text-anchor="middle">
+    <text
+      font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif"
+      font-weight="700"
+      font-size="14.5"
+      letter-spacing="3.5"
+      fill="#1E293B"
+    >
+      SMART HIRING BRIGHTER FUTURES
+    </text>
+  </g>
+
+  <!-- Subheading 2: "── PEOPLE  •  SKILLS  •  OPPORTUNITIES ──" -->
+  <g transform="translate(300, 514)">
+    <!-- Left Divider Line -->
+    <line x1="-200" y1="0" x2="-140" y2="0" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round" />
+
+    <!-- Centered Text with Bullets -->
+    <text
+      x="0"
+      y="3.5"
+      text-anchor="middle"
+      font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif"
+      font-weight="600"
+      font-size="11.5"
+      letter-spacing="2.5"
+      fill="#334155"
+    >
+      PEOPLE<tspan fill="#00A896" font-size="14">  •  </tspan>SKILLS<tspan fill="#00A896" font-size="14">  •  </tspan>OPPORTUNITIES
+    </text>
+
+    <!-- Right Divider Line -->
+    <line x1="140" y1="0" x2="200" y2="0" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round" />
+  </g>
+</svg>
